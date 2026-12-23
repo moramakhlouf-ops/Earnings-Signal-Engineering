@@ -1,0 +1,12 @@
+hmm:
+  n_components: 2
+  covariance_type: "diag"
+  n_iter: 1000
+  random_state: 42
+  favorable_feature: "vix_level"
+  confidence_threshold: 0.70
+  t_minus_offset_days: 3
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"

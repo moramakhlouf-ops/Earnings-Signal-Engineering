@@ -1,0 +1,10 @@
+signal,component,avg_per_trade_pct,ci95_pct,n
+T-3,Strategy return,0.7467,0.1063,15426
+T-3,Market over same days,0.6519,0.0521,15426
+T-3,Excess over market,0.0948,0.0944,15426
+T+0,Strategy return,0.7479,0.1023,15417
+T+0,Market over same days,0.877,0.0602,15417
+T+0,Excess over market,-0.1292,0.0855,15417
+PEAD,Strategy return,0.5223,0.1014,15400
+PEAD,Market over same days,0.6411,0.0606,15400
+PEAD,Excess over market,-0.1188,0.0851,15400

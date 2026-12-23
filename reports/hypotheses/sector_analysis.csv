@@ -1,0 +1,25 @@
+signal,test,sector,n_trades,statistic,p_value
+T-3,sector_mean,Communication Services,658,0.005177021838029873,0.0339
+T-3,sector_mean,Consumer Discretionary,1474,0.0106258782629149,0.0
+T-3,sector_mean,Consumer Staples,1027,0.00021542470194724903,0.4432
+T-3,sector_mean,Energy,648,0.004126891634439844,0.0916
+T-3,sector_mean,Financials,2362,0.007913753647370951,0.0
+T-3,sector_mean,Health Care,1870,0.005839739899559495,0.0
+T-3,sector_mean,Industrials,2484,0.007861288983993376,0.0
+T-3,sector_mean,Information Technology,2267,0.011756845712503374,0.0
+T-3,sector_mean,Materials,732,0.00799374849224719,0.0004
+T-3,sector_mean,Real Estate,928,0.008319434159764185,0.0
+T-3,sector_mean,Utilities,976,0.003955725194729832,0.0065
+T-3,kruskal_wallis,all,15426,23.498417420750158,0.009049064884674619
+T+0,sector_mean,Communication Services,658,0.006504255371983385,0.0077
+T+0,sector_mean,Consumer Discretionary,1473,0.013122217686391494,0.0
+T+0,sector_mean,Consumer Staples,1022,0.002160288677988389,0.0716
+T+0,sector_mean,Energy,648,0.00854923881869013,0.0025
+T+0,sector_mean,Financials,2363,0.0072607717950875315,0.0
+T+0,sector_mean,Health Care,1869,0.0035318455133078993,0.0046
+T+0,sector_mean,Industrials,2486,0.00970521713538494,0.0
+T+0,sector_mean,Information Technology,2262,0.009772822170435866,0.0
+T+0,sector_mean,Materials,732,0.006340998890116335,0.0039
+T+0,sector_mean,Real Estate,928,0.007694579364698668,0.0
+T+0,sector_mean,Utilities,976,0.0022236182741878717,0.0831
+T+0,kruskal_wallis,all,15417,20.860778967978653,0.02208555446328367

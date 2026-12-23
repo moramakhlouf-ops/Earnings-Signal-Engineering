@@ -1,0 +1,7 @@
+signal,subset,avg_per_trade_pct,ci95_pct,excess_avg_per_trade_pct,excess_ci95_pct,n
+T-3,All events (regime-blind),0.7467,0.1063,0.0948,0.0944,15426
+T-3,Favorable regime only,0.5688,0.1099,0.1024,0.0995,12597
+T-3,Risk-off regime only,1.539,0.3088,0.061,0.2622,2829
+T+0,All events (regime-blind),0.7479,0.1023,-0.1292,0.0855,15417
+T+0,Favorable regime only,0.5384,0.1049,-0.0655,0.0892,12740
+T+0,Risk-off regime only,1.7447,0.3096,-0.432,0.2499,2677

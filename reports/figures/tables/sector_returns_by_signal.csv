@@ -1,0 +1,23 @@
+signal,gics_sector,avg_per_trade_pct,ci95_pct,n
+T-3,Communication Services,0.5177,0.5603,658
+T-3,Consumer Discretionary,1.0626,0.4107,1474
+T-3,Consumer Staples,0.0215,0.305,1027
+T-3,Energy,0.4127,0.6136,648
+T-3,Financials,0.7914,0.2627,2362
+T-3,Health Care,0.584,0.2824,1870
+T-3,Industrials,0.7861,0.2586,2484
+T-3,Information Technology,1.1757,0.3142,2267
+T-3,Materials,0.7994,0.4875,732
+T-3,Real Estate,0.8319,0.3686,928
+T-3,Utilities,0.3956,0.3202,976
+T+0,Communication Services,0.6504,0.5355,658
+T+0,Consumer Discretionary,1.3122,0.4036,1473
+T+0,Consumer Staples,0.216,0.2922,1022
+T+0,Energy,0.8549,0.6133,648
+T+0,Financials,0.7261,0.2498,2363
+T+0,Health Care,0.3532,0.2658,1869
+T+0,Industrials,0.9705,0.2508,2486
+T+0,Information Technology,0.9773,0.2973,2262
+T+0,Materials,0.6341,0.4656,732
+T+0,Real Estate,0.7695,0.3562,928
+T+0,Utilities,0.2224,0.3151,976

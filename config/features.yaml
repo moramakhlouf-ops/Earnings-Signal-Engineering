@@ -1,0 +1,13 @@
+earnings:
+  surprise_lookback_quarters: 4
+
+technical:
+  return_windows_days: [5, 10, 20, 60]
+  sma_windows_days: [20, 50, 200]
+  atr_window_days: 14
+  rsi_window_days: 14
+  volume_avg_window_days: 20
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"

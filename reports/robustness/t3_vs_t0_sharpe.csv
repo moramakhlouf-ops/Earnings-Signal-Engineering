@@ -1,0 +1,2 @@
+test,sharpe_diff,ci_low,ci_high,bootstrap_pvalue
+"T-3 Sharpe > T+0 Sharpe (confidence-sized, block bootstrap 21d, 10000)",0.34063390708603913,-0.105257784350712,0.7608202922254447,0.0641

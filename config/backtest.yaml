@@ -1,0 +1,13 @@
+atr:
+  stop_multiplier: 2.0
+  target_multiplier: 3.0
+
+costs:
+  cost_bps_per_side: 5.0
+
+sizing:
+  position_size_cap_pct: 0.02
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"

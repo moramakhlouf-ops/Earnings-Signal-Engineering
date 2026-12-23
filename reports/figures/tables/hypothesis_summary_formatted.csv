@@ -1,0 +1,9 @@
+hypothesis,subtest,p_value,q_value,supported,effect_size,p_value_fmt,q_value_fmt
+H1,pre_signal_returns,0.0,0.0,True,0.0075,< 0.0001,< 0.0001
+H2,post_signal_vs_pead,0.0008,0.0011,True,0.0023,0.0008,0.0011
+H3,blend_vs_t3,0.8822,0.8822,False,-0.1378,0.8822,0.8822
+H3,blend_vs_t0,0.0277,0.0317,True,0.2126,0.0277,0.0317
+H4,t3,0.0,0.0,True,0.03,< 0.0001,< 0.0001
+H4,t0,0.0,0.0,True,0.0415,< 0.0001,< 0.0001
+H5,regime_asymmetry,0.0,0.0,True,0.0002,< 0.0001,< 0.0001
+H6,magnitude,0.0,0.0,True,0.3007,< 0.0001,< 0.0001

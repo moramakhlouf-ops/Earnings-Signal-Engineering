@@ -1,0 +1,5 @@
+variant,measure,avg_per_trade_pct,ci95_pct,n
+Held through announcement (as traded),Raw,0.7467,0.1063,15426
+Held through announcement (as traded),Excess over market,0.0948,0.0944,15426
+Exited before announcement,Raw,0.0188,0.0486,15426
+Exited before announcement,Excess over market,-0.0923,0.0401,15426

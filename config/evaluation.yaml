@@ -1,0 +1,23 @@
+feature_domains:
+  macro: [regime_state, regime_confidence, favorable_regime, vix_level, term_spread,
+          credit_spread, inflation_yoy, gdp_growth]
+  earnings: [surprise_mean_4q, surprise_std_4q, beat_streak, days_since_last_surprise,
+             surprise_direction]
+  technical: [return_5d, return_10d, return_20d, return_60d, price_vs_sma20, price_vs_sma50,
+              price_vs_sma200, sma20_vs_sma50, atr_pct, rsi_14, volume_ratio_20d,
+              announcement_gap_pct, announcement_day_return_pct, announcement_volume_ratio]
+
+pead:
+  flat_position_size_pct: 0.02
+
+stationarity_series:
+  - vix_level
+  - term_spread
+  - credit_spread
+  - inflation_yoy
+  - gdp_growth
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  reports_dir: "reports/evaluation"

@@ -1,0 +1,17 @@
+target:
+  holding_period_days: 20
+
+feature_selection:
+  correlation_threshold: 0.95
+  importance_threshold_pct: 1.0
+  baseline_model:
+    max_depth: 4
+    n_estimators: 100
+    learning_rate: 0.1
+    random_state: 42
+  train_split_fraction: 0.8
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  reports_dir: "reports/feature_selection"

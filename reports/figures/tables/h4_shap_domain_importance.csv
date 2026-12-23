@@ -1,0 +1,7 @@
+domain,mean_abs_shap,signal
+macro,0.8518,T-3
+earnings,0.1472,T-3
+technical,0.4852,T-3
+macro,1.169,T+0
+earnings,0.1526,T+0
+technical,0.6388,T+0

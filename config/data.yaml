@@ -1,0 +1,32 @@
+date_range:
+  start: "2015-01-01"
+  end: "2025-12-31"
+
+universe:
+  wikipedia_url: "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+
+macro:
+  series:
+    - VIXCLS
+    - T10Y2Y
+    - BAA10Y
+    - CPIAUCSL
+    - GDPC1
+  fred_csv_base_url: "https://fred.stlouisfed.org/graph/fredgraph.csv"
+
+earnings:
+  # yfinance 1.3.0 hard-caps get_earnings_dates(limit=...) at 100 (raises ValueError
+  # above that) — verified during Task 10's real dev-subset run. 100 still comfortably
+  # covers the study window (~40-44 quarterly earnings per ticker over 2015-2025).
+  history_limit: 100
+
+network:
+  price_batch_size: 50
+  earnings_request_delay_seconds: 1.5
+  max_retries: 3
+  retry_backoff_seconds: 5.0
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"

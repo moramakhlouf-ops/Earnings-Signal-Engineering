@@ -1,0 +1,3 @@
+outcome,mean_abs_reaction_pct,ci95_pct,mean_signed_reaction_pct,n
+Beat,4.0781,0.0607,0.9104,16336
+Miss,4.3788,0.1304,-1.9547,4549

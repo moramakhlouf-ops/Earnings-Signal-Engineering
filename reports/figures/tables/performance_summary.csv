@@ -1,0 +1,6 @@
+strategy,trades,avg_net_return_per_trade_pct,usd_per_10k_trade,hit_rate_pct,auc,open_trade_annualized_return_pct,open_trade_sharpe,open_trade_max_drawdown_pct,open_trade_final_value_of_100k_usd,sized_annualized_return_pct,sized_annualized_vol_pct,sized_sharpe,sized_max_drawdown_pct,sized_avg_capital_deployed_pct,sized_max_capital_deployed_pct
+T-3,15426.0,0.7467,74.6726,46.9402,0.5387,18.741,0.8309,-30.9547,391970.8,12.3026,9.872,0.9719,-11.565,31.6648,269.0028
+T+0,15417.0,0.7479,74.7879,47.9925,0.5475,1.7462,0.0495,-58.0149,114759.6,11.4977,15.3669,0.6217,-24.9172,51.0221,420.0837
+Blend,,,,,,,,,,12.0966,11.4823,0.8342,-16.6868,,
+PEAD,15400.0,0.5223,52.2334,47.7468,,9.876,0.5448,-27.4727,211483.0,,,,,,
+Market,,,,,,16.4476,0.73,-38.3812,335656.7,,,,,,

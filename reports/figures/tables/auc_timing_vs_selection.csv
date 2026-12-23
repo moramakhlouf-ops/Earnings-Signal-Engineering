@@ -1,0 +1,5 @@
+signal,measure,auc,ci
+T-3,Pooled AUC (timing + selection),0.5387,0.0
+T-3,Within-week AUC (selection only),0.5185,0.0135
+T+0,Pooled AUC (timing + selection),0.5475,0.0
+T+0,Within-week AUC (selection only),0.5322,0.0152

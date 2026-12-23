@@ -1,0 +1,4 @@
+series,weight,total_return_pct,annualized_return_pct,annualized_vol_pct,sharpe,sortino,max_drawdown_pct
+T-3,0.6087,151.9526,12.3026,9.872,0.9719,1.6638,-11.565
+T+0,0.3913,137.924,11.4977,15.3669,0.6217,1.0114,-24.9172
+Blend,1.0,148.2947,12.0966,11.4823,0.8342,1.4022,-16.6868

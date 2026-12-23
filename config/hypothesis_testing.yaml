@@ -1,0 +1,20 @@
+bootstrap:
+  n_resamples: 10000
+  random_state: 42
+
+h3:
+  block_size_days: 21
+
+h4:
+  n_resamples: 1000  # macro-domain permutation-importance test
+
+sector_analysis:
+  min_trade_count: 30  # per-sector minimum before a sector is reported inconclusive
+
+multiple_testing:
+  alpha: 0.05
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  reports_dir: "reports/hypotheses"

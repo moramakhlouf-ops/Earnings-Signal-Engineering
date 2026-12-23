@@ -1,0 +1,18 @@
+fold_scheme:
+  first_test_year: 2018
+  last_test_year: 2025
+  inner_train_fraction: 0.8
+
+xgboost_grid:
+  max_depth:        [3, 4, 6]
+  n_estimators:     [100, 300]
+  learning_rate:    [0.05, 0.1]
+  subsample:        [0.7, 1.0]
+  colsample_bytree: [0.7, 1.0]
+
+random_state: 42
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  reports_dir: "reports/model_training"

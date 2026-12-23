@@ -1,0 +1,13 @@
+signal,side,measure,avg_per_trade_pct,ci95_pct,n
+T-3,long,Raw,1.1449,0.1301,11109
+T-3,long,Excess over market,0.1298,0.1145,11109
+T-3,short,Raw,-0.2779,0.1756,4317
+T-3,short,Excess over market,0.0047,0.1643,4317
+T+0,long,Raw,1.336,0.1349,9766
+T+0,long,Excess over market,-0.2091,0.1119,9766
+T+0,short,Raw,-0.2685,0.1495,5651
+T+0,short,Excess over market,0.0089,0.1305,5651
+PEAD,long,Raw,0.933,0.1119,12183
+PEAD,long,Excess over market,-0.1661,0.0937,12183
+PEAD,short,Raw,-1.0327,0.2286,3217
+PEAD,short,Excess over market,0.0603,0.1998,3217

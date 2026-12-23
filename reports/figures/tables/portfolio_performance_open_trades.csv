@@ -1,0 +1,5 @@
+series,total_return_pct,annualized_return_pct,annualized_vol_pct,sharpe,sortino,max_drawdown_pct
+T-3,291.9708,18.741,20.1085,0.8309,1.2479,-30.9547
+T+0,14.7596,1.7462,18.384,0.0495,0.0732,-58.0149
+PEAD,111.483,9.876,14.6297,0.5448,0.8734,-27.4727
+Market,235.6567,16.4476,20.2743,0.73,1.0268,-38.3812
